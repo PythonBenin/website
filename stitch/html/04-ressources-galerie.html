@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#3676ab",
+                "accent-yellow": "#FFD43B",
+                "background-light": "#f6f7f8",
+                "background-dark": "#14191e",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<title>Python Bénin - Resources &amp; Gallery</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header / Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-10 py-4 bg-white dark:bg-slate-900">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-extrabold leading-tight tracking-tight">Python Bénin</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 text-sm font-semibold hover:text-primary transition-colors" href="#">Community</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary" href="#">Resources</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-semibold hover:text-primary transition-colors" href="#">Projects</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-semibold hover:text-primary transition-colors" href="#">Events</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<label class="hidden lg:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-slate-100 dark:bg-slate-800">
+<div class="text-slate-500 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="w-full min-w-0 flex-1 border-none bg-transparent focus:ring-0 text-slate-900 dark:text-slate-100 placeholder:text-slate-500 px-4 text-sm font-normal" placeholder="Search resources..." value=""/>
+</div>
+</label>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-xl h-10 px-5 bg-primary text-white text-sm font-bold tracking-wide hover:bg-primary/90 transition-all">
+<span>Join Us</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-accent-yellow" data-alt="User avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBYkGbxpVrrS9yj3Nj4fIUeZBz-giyNO0LZXfX8LcRYYQxrS3dS2kqZIoJiJ2RKIx-GNVGrcaMHAi3fzRRxOt47KgSYEGQ1aN4WJ2y9Oe9NWP3YwdrH9ajLyK2jgQO7FH8JHqdL3yjfd2VDgLZ8k2AXNhzpbcznifhqdaIhn1v3fB863zBVEetfJgw0ByokIS5OkdR5y0qBJU-8d1ackM5m3Z9_1TUn55H5Bf1g2nhejiq7IzcoIl8twOfKHo-pA33ApTCpjyl__-8");'></div>
+</div>
+</header>
+<main class="flex flex-1 flex-col px-4 md:px-20 lg:px-40 py-8">
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 mb-6">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined text-slate-400 text-xs">chevron_right</span>
+<span class="text-slate-900 dark:text-slate-100 text-sm font-bold">Resources &amp; Gallery</span>
+</div>
+<!-- Page Title & Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">
+<div class="flex flex-col gap-3 max-w-2xl">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl md:text-5xl font-black leading-tight tracking-tighter">Resources &amp; <span class="text-primary">Gallery</span></h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg font-normal">Explore the legacy of Python in Bénin. From community snapshots to advanced technical documentation and open-source contributions.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent-yellow text-slate-900 text-sm font-bold hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-lg">upload</span>
+<span>Submit Resource</span>
+</button>
+</div>
+</div>
+<!-- Tabs Section -->
+<div class="border-b border-slate-200 dark:border-slate-800 mb-8 overflow-x-auto">
+<div class="flex gap-10 min-w-max">
+<a class="flex items-center gap-2 border-b-4 border-primary text-primary pb-4 pt-2" href="#gallery">
+<span class="material-symbols-outlined">photo_library</span>
+<p class="text-sm font-bold uppercase tracking-wider">Event Gallery</p>
+</a>
+<a class="flex items-center gap-2 border-b-4 border-transparent text-slate-500 dark:text-slate-400 pb-4 pt-2 hover:text-primary transition-colors" href="#documentation">
+<span class="material-symbols-outlined">description</span>
+<p class="text-sm font-bold uppercase tracking-wider">Documentation</p>
+</a>
+<a class="flex items-center gap-2 border-b-4 border-transparent text-slate-500 dark:text-slate-400 pb-4 pt-2 hover:text-primary transition-colors" href="#opensource">
+<span class="material-symbols-outlined">code</span>
+<p class="text-sm font-bold uppercase tracking-wider">Open Source</p>
+</a>
+</div>
+</div>
+<!-- Content: Event Gallery Section -->
+<section class="mb-16" id="gallery">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold flex items-center gap-3">
+                        Recent Event Photos
+                        <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-md">New</span>
+</h2>
+<a class="text-primary font-bold text-sm flex items-center gap-1 hover:underline" href="#">View All <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-video lg:aspect-square">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Python workshop in Cotonou" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKytuf6LA0ShmKpjXILQwQTfMOIYx_Jno_B_p5LaM98ryTch1LjEzgfuq11BDoEzIru6QDJSLoyKnFeNPA_oqaoAD5RcE50CF9DScg0U5CrDP74T3sU9ETn7yQUAZFUufEy4PArus_0gOHHIGNclIkq6Xf5J9b0YQjj1ta6dS6KGEuN3p4Z2j29Eun1oVeXsCYuBx8UjfQINulCrAMVZjzq8Y6oZlkcunT_f7hV3rc5g7drR-a6qLB0vWwH3f5YeOr45sZuHZzLdQ');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+<p class="text-white text-sm font-medium">Cotonou Dev Workshop 2024</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-video lg:aspect-square">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Community meetup with speakers" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuARDLE0wppOPNzOzG6Drl3YypNsww2kx_CbphMfhqt0QZbsJdlHQZDC_oHezBFswVZU-o3PPk-cPqYoN1k8YxSHRdNxU6igp-qq_PKL9A7JqfjHLY7UzSAPL6LCh6iJ9ThMH6Edp8CSP8xKWdtUpzGWCefopReGOfVg_gnyahzPqo52QcKynUkcowwhxaQO0nnbJVLF7jxwAdhvcnPJbdRDZOExlGmN6h0nbedO_mvS2mi_Lqhpevh2o06WSmsr8n78fFGMhGytDV0');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+<p class="text-white text-sm font-medium">Monthly Python Meetup</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-video lg:aspect-square">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Code review session" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAuP4R8KQH2ZRCKHFbPmrZ7JhKh-GcZYWmxcRLK1VE42TWbhVBRvh2f4h_BOOKp_qI4MiYJD6_3Tret11QHABo13Kq8MmtPA53eqjpF9gu6aOv6vetQhQZj0UEGL-0EEtAltR-FORdgMqBD9gr4YCPK-JSWNSqxh3Aae_9u1pSySh9sfCHVrOsx-jrjTXlENuXX6WW2yAkjen3y6WImW-IQpuDHbKgqPEywYWF2NJC7sanvmLTQFMMqSa35r4xJp9yRAVsaI9Wrkj4');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+<p class="text-white text-sm font-medium">Sprint Hackathon Sessions</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-slate-200 aspect-video lg:aspect-square">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Python conference auditorium" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCNJ6X2qWv-lPcRgX2nznwlY9qAJxqSVwlz5dLaTOZmFfQgUqT0ntb8KarB8Z7G-mLk6Tp9e9GVDKRYglhuQBbD1zCJeYd4nLwbbmIWMT4Rc4ZSu0TeE1GZxtOAIFic0n_DHvra-ayn6mK6V4Hkjeof_6jfS-ZeCAsd_68oyRlE16eFlCK87q2JWlCmVEDUDdULCuCq9Ca1FXU-Tm30J_Ae6_OCUJSfCmN-bCNplV_8BopXZe50CJYbYxa3lu13w-iGevbGbur02LQ');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+<p class="text-white text-sm font-medium">PyCon Bénin Highlights</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Content: Documentation Section -->
+<section class="mb-16" id="documentation">
+<h2 class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold mb-8 flex items-center gap-3">
+                    Technical Documentation
+                    <span class="h-1 w-12 bg-accent-yellow rounded-full"></span>
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- PDF Doc -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 hover:shadow-md transition-all group">
+<div class="size-12 rounded-lg bg-red-50 dark:bg-red-900/20 text-red-600 flex items-center justify-center mb-4 group-hover:bg-red-600 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">picture_as_pdf</span>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 font-bold text-lg mb-2">Python for Beginners Guide</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 leading-relaxed">A comprehensive 40-page guide written by our local community leads in French and English.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-slate-500 font-medium uppercase tracking-tight">PDF • 4.2 MB</span>
+<button class="text-primary flex items-center gap-1 font-bold text-sm">
+                                Download <span class="material-symbols-outlined text-lg">download</span>
+</button>
+</div>
+</div>
+<!-- Video Doc -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 hover:shadow-md transition-all group">
+<div class="size-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">play_circle</span>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 font-bold text-lg mb-2">Django API Deployment</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 leading-relaxed">Full video workshop on deploying Python web applications using modern cloud infrastructures.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-slate-500 font-medium uppercase tracking-tight">MP4 • 120 MB</span>
+<button class="text-primary flex items-center gap-1 font-bold text-sm">
+                                Watch <span class="material-symbols-outlined text-lg">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- ZIP Doc -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 hover:shadow-md transition-all group">
+<div class="size-12 rounded-lg bg-accent-yellow/20 text-slate-800 flex items-center justify-center mb-4 group-hover:bg-accent-yellow group-hover:text-slate-900 transition-colors">
+<span class="material-symbols-outlined text-3xl">folder_zip</span>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 font-bold text-lg mb-2">AI Dataset Collection</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-6 leading-relaxed">Sample datasets for natural language processing on local languages of Bénin.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-slate-500 font-medium uppercase tracking-tight">ZIP • 15.8 MB</span>
+<button class="text-primary flex items-center gap-1 font-bold text-sm">
+                                Download <span class="material-symbols-outlined text-lg">download</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Content: Open Source Projects Section -->
+<section class="mb-16" id="opensource">
+<div class="bg-slate-900 dark:bg-slate-950 rounded-2xl p-8 md:p-12 overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="relative z-10">
+<h2 class="text-white text-3xl font-black mb-4">Open Source Contributions</h2>
+<p class="text-slate-400 text-lg mb-8 max-w-xl">We believe in building in public. Explore our community-led projects on GitHub and start contributing today.</p>
+<div class="space-y-4">
+<!-- Project 1 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-5 rounded-xl bg-slate-800/50 border border-slate-700 hover:border-primary transition-all">
+<div class="flex items-center gap-4 mb-4 md:mb-0">
+<div class="size-10 rounded bg-slate-700 flex items-center justify-center text-accent-yellow">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<div>
+<h4 class="text-white font-bold">Benin-Local-NLP-Tools</h4>
+<p class="text-slate-400 text-xs">A toolkit for Fon and Yoruba language processing in Python.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="size-2 rounded-full bg-primary"></span>
+<span class="text-slate-300 text-xs font-medium">Python</span>
+</div>
+<div class="flex items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="text-xs">124</span>
+</div>
+<a class="px-4 py-2 rounded-lg bg-white/10 text-white text-sm font-bold hover:bg-white/20 transition-all" href="#">Repository</a>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-5 rounded-xl bg-slate-800/50 border border-slate-700 hover:border-primary transition-all">
+<div class="flex items-center gap-4 mb-4 md:mb-0">
+<div class="size-10 rounded bg-slate-700 flex items-center justify-center text-accent-yellow">
+<span class="material-symbols-outlined">map</span>
+</div>
+<div>
+<h4 class="text-white font-bold">Open-Admin-Maps-BJ</h4>
+<p class="text-slate-400 text-xs">Django-based visualizer for Benin's administrative boundaries.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="size-2 rounded-full bg-primary"></span>
+<span class="text-slate-300 text-xs font-medium">Python</span>
+</div>
+<div class="flex items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="text-xs">89</span>
+</div>
+<a class="px-4 py-2 rounded-lg bg-white/10 text-white text-sm font-bold hover:bg-white/20 transition-all" href="#">Repository</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-12 px-10">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<svg class="size-6" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+<span class="font-extrabold text-slate-900 dark:text-slate-100">Python Bénin</span>
+</div>
+<p class="text-slate-500 text-sm">© 2024 Python User Group Bénin. Promoting Python and Open Source.</p>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">link</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">group</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

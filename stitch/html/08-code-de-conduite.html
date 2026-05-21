@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#3676ab",
+                "background-light": "#f6f7f8",
+                "background-dark": "#14191e",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<title>Code of Conduct - Python Bénin</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-10 py-3 bg-white dark:bg-background-dark sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Python Bénin</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Events</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Community</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Resources</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<label class="hidden lg:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-slate-400 flex border-none bg-slate-100 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-xl">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-0 h-full placeholder:text-slate-400 px-4 rounded-r-xl text-base font-normal" placeholder="Search resources..."/>
+</div>
+</label>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-xl h-10 px-5 bg-primary text-white text-sm font-bold hover:opacity-90 transition-opacity">
+                    Join Us
+                </button>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 md:px-10 lg:px-40">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- Hero Section -->
+<div class="@container">
+<div class="@[480px]:py-3">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-slate-900 @[480px]:rounded-xl min-h-[320px] relative" data-alt="Group of diverse developers collaborating around a laptop" style='background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfskEzFmXdxTk-uFTElM5NvsXZjO0ICWvxr46gnfacSf7CruUI2MyCRZwrq1IYgdYmYbRXxI3chKVBGdRESLyKS6v2WY34Dd_dYItxUUYFOApAoUFr6wc25xXeZeD1fh7u5nyYh02wtDI-pcGRH91QExwzal982iE3oBDvL61v8dnhWnH-0OrOQ1GeJlygz8Ko1uCV8tGm5Ck_y_wTKXqpPJPvnkBvgSOioEs8ROy2qB_1ARRRtRRvyQqOMoaJ9IyvzTAQ1fq4dD4");'>
+<div class="flex p-8 flex-col gap-2">
+<h1 class="text-white tracking-tight text-4xl md:text-5xl font-extrabold leading-tight">Code of Conduct</h1>
+<p class="text-slate-200 text-lg max-w-2xl">Building a safe, welcoming, and inclusive community for all Pythonistas in Bénin.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 py-6 px-4">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+<span class="text-slate-900 dark:text-white text-sm font-medium">Code of Conduct</span>
+</div>
+<!-- Content Sections -->
+<div class="bg-white dark:bg-background-dark rounded-xl p-8 shadow-sm border border-slate-200 dark:border-slate-800">
+<section class="mb-12">
+<h2 class="text-primary text-2xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined">verified_user</span> Our Commitment
+                        </h2>
+<p class="text-slate-700 dark:text-slate-300 text-lg leading-relaxed">
+                            Python Bénin is dedicated to providing a respectful, inclusive, and harassment-free experience for everyone, regardless of gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, or religion. We do not tolerate harassment of community members in any form.
+                        </p>
+</section>
+<div class="grid md:grid-cols-2 gap-8 mb-12">
+<!-- Expected Behavior -->
+<section class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/20">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-green-600">check_circle</span> Expected Behavior
+                            </h3>
+<ul class="space-y-3 text-slate-700 dark:text-slate-300">
+<li class="flex gap-3"><span class="text-primary font-bold">•</span> Be kind and considerate to others.</li>
+<li class="flex gap-3"><span class="text-primary font-bold">•</span> Use welcoming and inclusive language.</li>
+<li class="flex gap-3"><span class="text-primary font-bold">•</span> Respect different viewpoints and experiences.</li>
+<li class="flex gap-3"><span class="text-primary font-bold">•</span> Gracefully accept constructive criticism.</li>
+<li class="flex gap-3"><span class="text-primary font-bold">•</span> Focus on what is best for the community.</li>
+</ul>
+</section>
+<!-- Unacceptable Behavior -->
+<section class="bg-red-50 dark:bg-red-900/10 p-6 rounded-xl border border-red-100 dark:border-red-900/30">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-red-600">cancel</span> Unacceptable Behavior
+                            </h3>
+<ul class="space-y-3 text-slate-700 dark:text-slate-300">
+<li class="flex gap-3"><span class="text-red-500 font-bold">•</span> Harassment or discriminatory behavior.</li>
+<li class="flex gap-3"><span class="text-red-500 font-bold">•</span> Public or private harassment of any kind.</li>
+<li class="flex gap-3"><span class="text-red-500 font-bold">•</span> Trolling, insulting, or derogatory comments.</li>
+<li class="flex gap-3"><span class="text-red-500 font-bold">•</span> Publishing private info without permission.</li>
+<li class="flex gap-3"><span class="text-red-500 font-bold">•</span> Unwelcome sexual attention or advances.</li>
+</ul>
+</section>
+</div>
+<!-- Reporting -->
+<section class="mb-12 border-t border-slate-200 dark:border-slate-800 pt-10">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="flex-1">
+<h2 class="text-slate-900 dark:text-white text-2xl font-bold mb-4">Reporting Mechanisms</h2>
+<p class="text-slate-700 dark:text-slate-300 mb-6">
+                                    If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact the Python Bénin organizers immediately.
+                                </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl">mail</span>
+<div>
+<p class="font-bold text-slate-900 dark:text-white">Email Us</p>
+<a class="text-primary hover:underline" href="mailto:coc@pythonbenin.org">coc@pythonbenin.org</a>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl">chat</span>
+<div>
+<p class="font-bold text-slate-900 dark:text-white">Anonymous Form</p>
+<a class="text-primary hover:underline" href="#">Submit an anonymous report</a>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/3 bg-slate-900 text-white p-6 rounded-xl">
+<h4 class="font-bold text-lg mb-4">Enforcement</h4>
+<p class="text-sm text-slate-300 mb-4 leading-relaxed">
+                                    Participants asked to stop any harassing behavior are expected to comply immediately. Organizers may take any action they deem appropriate, including warning the offender or expulsion from the community/event.
+                                </p>
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">security</span>
+<span class="text-xs uppercase tracking-wider font-bold">Safe Community</span>
+</div>
+</div>
+</div>
+</section>
+<!-- PSF Credit -->
+<footer class="pt-8 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-slate-500 text-sm italic">
+                            This Code of Conduct is adapted from the <a class="text-primary hover:underline" href="#">Python Software Foundation Code of Conduct</a>.
+                        </p>
+</footer>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 py-12 px-10">
+<div class="max-w-[960px] mx-auto grid md:grid-cols-3 gap-10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-bold text-lg text-slate-900 dark:text-white">Python Bénin</span>
+</div>
+<p class="text-slate-500 text-sm">Empowering the local tech ecosystem through the Python programming language.</p>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 dark:text-white mb-4">Resources</h5>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">Learning Materials</a></li>
+<li><a class="hover:text-primary" href="#">PyCon Bénin</a></li>
+<li><a class="hover:text-primary" href="#">Job Board</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 dark:text-white mb-4">Connect</h5>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+<a class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-[960px] mx-auto mt-10 pt-6 border-t border-slate-100 dark:border-slate-800 text-center text-slate-400 text-xs">
+                © 2024 Python Bénin. All rights reserved.
+            </div>
+</footer>
+</div>
+</div>
+</body></html>

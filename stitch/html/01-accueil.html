@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#3676ab",
+              "accent-yellow": "#ffd43b",
+              "background-light": "#f6f7f8",
+              "background-dark": "#14191e",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Python Bénin - La Maison des Pythonistes</title>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-3xl">code</span>
+</div>
+<div class="flex flex-col">
+<h2 class="text-xl font-extrabold leading-none tracking-tight text-primary">Python <span class="text-accent-yellow">Bénin</span></h2>
+<span class="text-[10px] uppercase tracking-widest font-bold opacity-70">Communauté Locale</span>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Accueil</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Événements</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Communauté</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Ressources</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-primary/25">
+                        Rejoindre
+                    </button>
+<div class="size-10 rounded-full border-2 border-accent-yellow p-0.5">
+<div class="w-full h-full bg-slate-200 rounded-full bg-cover bg-center" data-alt="Photo de profil de l'utilisateur" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCrq7oY7DalmCGVQ_9852EZ_6y_-ygWcobaWZp-HufqyOdFXX57__SX2PZDlwpcedrtZvdXF4xtIxAXpjJfJ0YhbEY_4_Nz0M2dWYcVIRcNkiEfWQG-30FQSn4pfvIeuYM9DpMdS63migrEY4_qeZkmIZWNxZZsbifaRpMMt0yPxQmpTN8rW-mBIWjygbnexP_BqGaG80mb8BYBRoQvNwWGBPnSjk5ZzlXV_FluFWKeB_AO-wCP_iSxtJQ1CntqeXOlE36sxGI9WD8");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative px-6 py-16 md:py-24 bg-gradient-to-b from-white to-background-light dark:from-background-dark dark:to-slate-900 overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-8 relative z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                            Communauté active
+                        </div>
+<div class="flex flex-col gap-4">
+<h1 class="text-slate-900 dark:text-white text-5xl md:text-7xl font-black leading-tight tracking-tight">
+                                La maison des <span class="text-primary italic">Pythonistes</span> au <span class="text-accent-yellow">Bénin</span>
+</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg md:text-xl max-w-xl leading-relaxed">
+                                Rejoignez la plus grande communauté de développeurs Python au Bénin. Apprenez, partagez et bâtissez le futur technologique ensemble.
+                            </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 bg-primary text-white text-base font-bold shadow-xl shadow-primary/20 hover:bg-primary/90 transition-all">
+                                S'inscrire maintenant
+                            </button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-base font-bold hover:bg-slate-50 transition-all">
+                                En savoir plus
+                            </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-accent-yellow/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-20 -left-20 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="relative w-full aspect-square md:aspect-video lg:aspect-square bg-slate-200 rounded-3xl overflow-hidden shadow-2xl border-8 border-white dark:border-slate-800" data-alt="Développeurs béninois travaillant sur Python" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbgD-vz6gXs0Lq0AnLkkLd1JvASdDd_mUiNzrsNbKuPlVi-tAwjkeR1xvOPFM2g0qyG1rslcJSadtJ_2HtZpBH3-ssyWxtozA9Gl67efrHAeYM1F69WVgzLJKJWAoFfiW3lPc14X9LmY41vsVMmwEi6egWWeNOyMcgz-yBpDd3VlUe4EaMIL-lNXbpasTcTESMgqMngtwP-imUTz7GqQPgoaErKNfeP4lj_ZtYKj0SUFdW4oa1ur-UVbqA6tgx89UfGvaZM8bKuPo");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 p-4 bg-white/10 backdrop-blur-md rounded-xl border border-white/20">
+<p class="text-white text-sm font-medium italic">"Le Pythonisme au Bénin n'est pas qu'un langage, c'est une fraternité."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="px-6 py-12 -mt-12 relative z-20">
+<div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="group flex items-center gap-6 bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-xl border border-slate-100 dark:border-slate-700 hover:border-primary/50 transition-all">
+<div class="size-14 flex items-center justify-center bg-primary/10 text-primary rounded-xl group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-bold uppercase tracking-wider">Membres</p>
+<p class="text-3xl font-black text-slate-900 dark:text-white">1,200+</p>
+</div>
+</div>
+<div class="group flex items-center gap-6 bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-xl border border-slate-100 dark:border-slate-700 hover:border-primary/50 transition-all">
+<div class="size-14 flex items-center justify-center bg-accent-yellow/10 text-accent-yellow rounded-xl group-hover:bg-accent-yellow group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">event</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-bold uppercase tracking-wider">Événements</p>
+<p class="text-3xl font-black text-slate-900 dark:text-white">50+</p>
+</div>
+</div>
+<div class="group flex items-center gap-6 bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-xl border border-slate-100 dark:border-slate-700 hover:border-primary/50 transition-all">
+<div class="size-14 flex items-center justify-center bg-primary/10 text-primary rounded-xl group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-bold uppercase tracking-wider">Projets Open Source</p>
+<p class="text-3xl font-black text-slate-900 dark:text-white">20+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Events Section -->
+<section class="px-6 py-20 max-w-7xl mx-auto">
+<div class="flex items-end justify-between mb-12">
+<div class="flex flex-col gap-2">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest">Ne manquez rien</h2>
+<h3 class="text-slate-900 dark:text-white text-4xl font-black tracking-tight">Événements à venir</h3>
+</div>
+<a class="hidden md:flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+                        Voir tout l'agenda
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Event Card 1 -->
+<div class="flex flex-col bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700 group hover:-translate-y-2 transition-transform">
+<div class="relative h-56 overflow-hidden">
+<div class="w-full h-full bg-slate-200 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Conférence Python à Cotonou" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyrfzMvMzFT_b_39DzSVdba6O6HhfVDnL6qLDSgrJ6rwUbXGXpaBAEtaROFNRDa2iIS3Ir9NEbFtOGDXUcFY5gQCjqlUjuwVx_dCdFlqBFJSqiiW7jkIeYsVayzh1-dBbDbAiWkSUObvdE3d3vjx7oA1-lEI9TNCMiecDXvd5ocmSFLqtgZa93BhblUVGZ5nsbNiUyoyvq6Qd-8r9DYZ37WzHDNAioWzddm980OmwJ8l1qcHnOrlV5lJPSpUJ9dTfI_hWJobJQqw8");'></div>
+<div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Conférence</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm mb-3">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                                15 Octobre 2023
+                            </div>
+<h4 class="text-slate-900 dark:text-white text-xl font-bold mb-2 group-hover:text-primary transition-colors">Python Conf Cotonou</h4>
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-sm text-primary">location_on</span>
+<span data-location="Cotonou">Cotonou, Bénin</span>
+</div>
+<button class="mt-6 w-full py-3 rounded-xl border-2 border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all">S'inscrire</button>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="flex flex-col bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700 group hover:-translate-y-2 transition-transform">
+<div class="relative h-56 overflow-hidden">
+<div class="w-full h-full bg-slate-200 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Atelier Django en ligne" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAs3g1uKk0fhQlNywVTag3YxiQyjS6jwCjueT4oytq4Cz927dAjxP9tjHI6CQ0ivwvZBYqsoB6ruCqdaZnDQWDcjtCXmE3OOEn94gmx3kpT7TekO-oQkAIQmK53tye-aKnOTq230wgzjB8ASCcSDcyf97nB-aQ7t0FfHusw1UaNYD0qSNJkNjPlLiI6p6LS56eppzs8rhIaXKaI7_P8WqsSr0-50xS4Qw2eLZG-tK7vei8DSlulfwve6646mySJ-rVyAyag75avk00");'></div>
+<div class="absolute top-4 left-4 bg-accent-yellow text-slate-900 text-xs font-bold px-3 py-1 rounded-full uppercase">Webinaire</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm mb-3">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                                22 Octobre 2023
+                            </div>
+<h4 class="text-slate-900 dark:text-white text-xl font-bold mb-2 group-hover:text-primary transition-colors">Atelier Django Débutant</h4>
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-sm text-primary">videocam</span>
+                                En ligne
+                            </div>
+<button class="mt-6 w-full py-3 rounded-xl border-2 border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all">Réserver ma place</button>
+</div>
+</div>
+<!-- Event Card 3 -->
+<div class="flex flex-col bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700 group hover:-translate-y-2 transition-transform">
+<div class="relative h-56 overflow-hidden">
+<div class="w-full h-full bg-slate-200 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Meetup Data Science à Parakou" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAs7nKaCE3jbi47wn5wnBC03JamjwsGs8As3rlKaAH73y6R20wyh6wsetuF56XOchFzMJqDEqfg8D269E0OyzgabAlZLmJRknLyqVRaAbYl0yUIxRoDGjYjB_t1jlQ4ChszqczUtlZr4wBTTMhe4fWkVkZdk4Ei-1K6ltD_Zy06SG7EmQTLU1b-UxcrqI7F7AYFaZsgAPKmtcRCk2tWilbneZyC8WvYsefFFGCP0lyZZgiVGIOXfOIKV9FXzcI12qc1lcMsQy1qHTg");'></div>
+<div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Meetup</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm mb-3">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                                05 Novembre 2023
+                            </div>
+<h4 class="text-slate-900 dark:text-white text-xl font-bold mb-2 group-hover:text-primary transition-colors">Meetup Data Science</h4>
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm">
+<span class="material-symbols-outlined text-sm text-primary">location_on</span>
+<span data-location="Parakou">Parakou, Bénin</span>
+</div>
+<button class="mt-6 w-full py-3 rounded-xl border-2 border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all">S'inscrire</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 px-6 py-12">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="size-8 flex items-center justify-center bg-primary rounded text-white">
+<span class="material-symbols-outlined text-xl">code</span>
+</div>
+<h2 class="text-xl font-extrabold text-primary">Python Bénin</h2>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm max-w-xs">Promouvoir le langage Python et les technologies open source au Bénin.</p>
+</div>
+<div class="flex gap-10">
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-slate-900 dark:text-white">Communauté</h4>
+<a class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary" href="#">Membres</a>
+<a class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary" href="#">Slack / Discord</a>
+<a class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-slate-900 dark:text-white">Légal</h4>
+<a class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary" href="#">Conditions</a>
+<a class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary" href="#">Confidentialité</a>
+</div>
+</div>
+<div class="flex gap-4">
+<a class="size-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="size-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 text-center text-slate-400 text-xs">
+                © 2023 Python Bénin. Tous droits réservés.
+            </div>
+</footer>
+</div>
+</div>
+</body></html>

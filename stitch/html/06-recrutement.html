@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3676ab",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#14191e",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Header -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-10 py-3 bg-white dark:bg-slate-900 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-extrabold leading-tight tracking-tight">Python Bénin</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Communauté</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Événements</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary pb-1" href="#">Emplois</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Ressources</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<label class="hidden lg:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-slate-100 dark:bg-slate-800">
+<div class="text-slate-400 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:outline-0 focus:ring-0 h-full placeholder:text-slate-400 px-3 text-sm font-normal" placeholder="Rechercher..." value=""/>
+</div>
+</label>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-xl h-10 px-5 bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-all">
+                        Connexion
+                    </button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDRUCBSi2Qih4XQc6badH3Gvv6mnWpZWb8ON7At7zIcxyfyU-N_3mljBqATfQLpXBTchzQIkKUKmpL-wMEra7H2pAeTw5MzgqV6zR4PIg-Fd1pQDRZmcOWHEhJV3L6kf42GfkSx5FqzVNN7VIrCKbzEDI2yCcwLmi0sU6DJFQ4H3dsSnEpvfsn8mBui0B52OIC2H7aPO3xzmG9fvfJHsM-BJ1H6tWVREvWmMEra_Gi1HLRt02zhB_ihEghU9IX12O3qMPGdxDBJLs");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 md:px-10 lg:px-40">
+<div class="layout-content-container flex flex-col max-w-[1000px] flex-1 gap-8">
+<!-- Hero Section -->
+<section class="flex flex-wrap justify-between items-end gap-6 pb-6 border-b border-slate-200 dark:border-slate-800">
+<div class="flex min-w-72 flex-col gap-3">
+<h1 class="text-slate-900 dark:text-white text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">Emplois Python au Bénin</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg max-w-2xl">Rejoignez les meilleures entreprises de l'écosystème tech béninois. Trouvez le poste qui correspond à votre expertise Python, Django ou FastAPI.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-12 px-6 bg-primary/10 text-primary text-sm font-bold hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined mr-2">add_circle</span>
+                                Publier une offre
+                            </button>
+</div>
+</section>
+<!-- Filters and Search -->
+<div class="flex flex-col gap-6">
+<div class="flex flex-wrap gap-3">
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-xl bg-primary text-white px-4 text-sm font-semibold shadow-sm shadow-primary/20">
+<span>Tout</span>
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-primary transition-all">
+<span>Remote</span>
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-primary transition-all">
+<span>Cotonou</span>
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-primary transition-all">
+<span>Freelance</span>
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-primary transition-all">
+<span>Junior / Senior</span>
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="block w-full h-14 pl-12 pr-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary transition-all text-slate-900 dark:text-white" placeholder="Rechercher par titre ou mot-clé (ex: Backend Developer, Django, Data Science)..." type="text"/>
+</div>
+</div>
+<!-- Job Listings -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Dernières opportunités (12)</h3>
+<div class="flex items-center gap-2 text-sm text-slate-500">
+<span>Trier par:</span>
+<button class="font-bold text-primary flex items-center">Récents <span class="material-symbols-outlined text-[16px]">sort</span></button>
+</div>
+</div>
+<!-- Job Card 1 -->
+<div class="flex items-stretch justify-between gap-6 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-100 dark:border-slate-800 hover:border-primary dark:hover:border-primary transition-all group cursor-pointer">
+<div class="flex flex-[3_3_0px] flex-col gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-wider">Nouveau</span>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">CDI</span>
+</div>
+<h4 class="text-slate-900 dark:text-white text-xl font-extrabold group-hover:text-primary transition-colors">Senior Python Backend Engineer</h4>
+<div class="flex items-center gap-4 text-slate-500 dark:text-slate-400 text-sm mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">apartment</span> Tech Solutions Bénin</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">location_on</span> Cotonou, Bénin</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">payments</span> 800k - 1.2M CFA / mois</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">Django</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">PostgreSQL</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">Docker</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<p class="text-slate-400 text-xs italic">Publié il y a 2 heures</p>
+<button class="flex items-center gap-1 text-primary font-bold text-sm hover:underline">
+                                        Voir les détails <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="hidden sm:block w-32 h-32 bg-slate-50 dark:bg-slate-800 rounded-xl overflow-hidden self-center border border-slate-100 dark:border-slate-700">
+<div class="w-full h-full bg-center bg-no-repeat bg-contain p-4" data-alt="Company logo for Tech Solutions" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD52lQJ4_9GsV6xhAFCgAw5I93fXMszdneuHSt0Mg1cabJiNmsiP84d418opyyzeV62mKCOxiodMvU5OZH8z_qgE1LWgXxLsDRKWFo55LUpp6k20Xl0IEbt8nuxjqfFK5fC1ioHX4sOSZE1yI8czboRXsYDTLYkWRT3Gq7HWKm-uHQmp5_TZiIWC6rj9xQ-wJQCoz-KUNx8PGSRI-AAHYc501hJJIZrSWxXMRtZjmhRlfUdUjJ4d-l-q6XkNq6A0Ru7WggnRRv0Ndw");'></div>
+</div>
+</div>
+<!-- Job Card 2 -->
+<div class="flex items-stretch justify-between gap-6 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-100 dark:border-slate-800 hover:border-primary dark:hover:border-primary transition-all group cursor-pointer">
+<div class="flex flex-[3_3_0px] flex-col gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 text-[10px] font-bold uppercase tracking-wider">Full Remote</span>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Freelance</span>
+</div>
+<h4 class="text-slate-900 dark:text-white text-xl font-extrabold group-hover:text-primary transition-colors">Python Developer (Data Science focus)</h4>
+<div class="flex items-center gap-4 text-slate-500 dark:text-slate-400 text-sm mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">apartment</span> DataSense AI</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">location_on</span> Télétravail</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">schedule</span> 6 mois+</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">Pandas</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">FastAPI</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">NumPy</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<p class="text-slate-400 text-xs italic">Publié hier</p>
+<button class="flex items-center gap-1 text-primary font-bold text-sm hover:underline">
+                                        Voir les détails <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="hidden sm:block w-32 h-32 bg-slate-50 dark:bg-slate-800 rounded-xl overflow-hidden self-center border border-slate-100 dark:border-slate-700">
+<div class="w-full h-full bg-center bg-no-repeat bg-contain p-4" data-alt="Company logo for DataSense AI" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKJtSuAjE7vORRNB6IkFhvA0JY2yW6QnMNCAmhTDPfRHejzXfL3zQSZbwAiMVn-MoadanFfE88do9lDbCudSFyX4JKMwfAuLb69m3WqBaU242Ks17LHGEl7nJOez5GFSwX92gk-c-JyT_PbbLhHqlBGqYcP4sKjMF1Tk6snfrgZnDiEel6BuHiglgyC7ltiavk-bRYKeR1lsHbKR75-3zOtKpcoS65oqRDWQYk_QHCyO_3M9pfJ_9xSMj2VfuS2hJ-5sVUC8pbB98");'></div>
+</div>
+</div>
+<!-- Job Card 3 -->
+<div class="flex items-stretch justify-between gap-6 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-100 dark:border-slate-800 hover:border-primary dark:hover:border-primary transition-all group cursor-pointer">
+<div class="flex flex-[3_3_0px] flex-col gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">CDD</span>
+</div>
+<h4 class="text-slate-900 dark:text-white text-xl font-extrabold group-hover:text-primary transition-colors">Développeur Fullstack (Python/React)</h4>
+<div class="flex items-center gap-4 text-slate-500 dark:text-slate-400 text-sm mt-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">apartment</span> Digital Agency</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">location_on</span> Abomey-Calavi, Bénin</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">Python</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">React</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-medium">AWS</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<p class="text-slate-400 text-xs italic">Publié il y a 3 jours</p>
+<button class="flex items-center gap-1 text-primary font-bold text-sm hover:underline">
+                                        Voir les détails <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="hidden sm:block w-32 h-32 bg-slate-50 dark:bg-slate-800 rounded-xl overflow-hidden self-center border border-slate-100 dark:border-slate-700">
+<div class="w-full h-full bg-center bg-no-repeat bg-contain p-4" data-alt="Company logo for Digital Agency" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSPdJ6h-f9d7i7nLCoKxVRB8493Qx-g1UQ-VT0Kmboc0EAE2z2vaaun4EMJ91pzgzH5omOKYODMbznKM6wQ3jq1Qn-UKRZTd9Txln-uSgh6Dpy3ZGQ8oqajbssFLBCNdG1FkX6OTL1nFoZhT9m5ym51YKVbq1oiAr6thZDgCEvMcoVaCaKPKzpKCBqbPN9lkyY3V3yjzpBgOcuck-FSZi4uhVxiFTCX6VPcujZXjKvvEVrGerdfynogJx40YBFqUnfU9Am3X3j2vw");'></div>
+</div>
+</div>
+</div>
+<!-- Post a Job Section -->
+<section class="mt-8 rounded-2xl bg-primary overflow-hidden relative group">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.2),transparent)] opacity-50"></div>
+<div class="p-8 md:p-12 relative flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex flex-col gap-4 text-white max-w-xl text-center md:text-left">
+<h3 class="text-3xl font-extrabold">Vous recrutez des talents Python ?</h3>
+<p class="text-primary-100 text-lg opacity-90">Mettez votre offre en avant auprès de la communauté Python la plus active du Bénin. Touchez des milliers de développeurs qualifiés.</p>
+<ul class="flex flex-col gap-2 mt-2">
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-[20px]">check_circle</span> Visibilité ciblée</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-[20px]">check_circle</span> Candidats vérifiés par la communauté</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-[20px]">check_circle</span> Support au recrutement local</li>
+</ul>
+</div>
+<div class="shrink-0">
+<button class="bg-white text-primary px-8 py-4 rounded-xl font-extrabold text-lg shadow-xl shadow-black/10 hover:scale-105 transition-transform">
+                                    Publier maintenant
+                                </button>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="bg-slate-100 dark:bg-slate-900/50 rounded-2xl p-8 flex flex-col items-center text-center gap-4">
+<div class="p-3 bg-primary/10 rounded-full text-primary">
+<span class="material-symbols-outlined text-[32px]">mail</span>
+</div>
+<h4 class="text-2xl font-bold text-slate-900 dark:text-white">Ne manquez aucune opportunité</h4>
+<p class="text-slate-500 dark:text-slate-400 max-w-md">Recevez chaque semaine les meilleures offres d'emploi Python directement dans votre boîte mail.</p>
+<form class="flex w-full max-w-md gap-2 mt-4">
+<input class="flex-1 rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white px-4 h-12" placeholder="votre@email.com" type="email"/>
+<button class="bg-primary text-white px-6 h-12 rounded-xl font-bold hover:bg-primary/90 transition-colors">S'inscrire</button>
+</form>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="border-t border-slate-200 dark:border-slate-800 py-12 bg-white dark:bg-slate-900 mt-auto">
+<div class="max-w-[1000px] mx-auto px-10 flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4 max-w-xs">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold">Python Bénin</h2>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm">La communauté officielle des développeurs Python au Bénin. Apprendre, partager et grandir ensemble.</p>
+<div class="flex gap-4 text-slate-400">
+<a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">groups</span></a>
+<a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">code</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-10">
+<div class="flex flex-col gap-4">
+<h5 class="text-slate-900 dark:text-white font-bold">Communauté</h5>
+<ul class="flex flex-col gap-2 text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">Membres</a></li>
+<li><a class="hover:text-primary" href="#">Slack / Discord</a></li>
+<li><a class="hover:text-primary" href="#">Événements</a></li>
+<li><a class="hover:text-primary" href="#">À propos</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-slate-900 dark:text-white font-bold">Ressources</h5>
+<ul class="flex flex-col gap-2 text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">Blog</a></li>
+<li><a class="hover:text-primary" href="#">Tutoriels</a></li>
+<li><a class="hover:text-primary" href="#">FAQ</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-[1000px] mx-auto px-10 mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 flex justify-between items-center text-xs text-slate-400">
+<p>© 2024 Python Bénin. Tous droits réservés.</p>
+<div class="flex gap-4">
+<a href="#">Confidentialité</a>
+<a href="#">Conditions</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
