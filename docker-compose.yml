@@ -1,15 +1,14 @@
-version: '3'
-
 services:
   payload:
-    image: node:20-alpine
+    build:
+      context: .
+      dockerfile: Dockerfile
     ports:
       - '3000:3000'
     volumes:
       - .:/home/node/app
-      - node_modules:/home/node/app/node_modules
-    working_dir: /home/node/app/
-    command: sh -c "corepack enable && corepack prepare pnpm@latest --activate && pnpm install && pnpm dev"
+    # working_dir: /home/node/app/
+    # command: sh -c "corepack enable && corepack prepare pnpm@latest --activate && pnpm install && pnpm dev"
     depends_on:
       - mongo
       # - postgres
@@ -25,8 +24,8 @@ services:
       - --storageEngine=wiredTiger
     volumes:
       - data:/data/db
-    logging:
-      driver: none
+    # logging:
+    #   driver: none
 
   # Uncomment the following to use postgres
   # postgres:
@@ -40,4 +39,3 @@ services:
 volumes:
   data:
   # pgdata:
-  node_modules:
